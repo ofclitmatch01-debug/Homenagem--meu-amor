@@ -1,0 +1,22 @@
+HOMENAGEM — MEU AMOR ❤️
+
+ARQUIVOS
+- index.html: página completa.
+- assets/fotos/foto1.jpg até foto4.jpg: coloque as fotos do casal com esses nomes.
+- assets/musica.mp3: coloque a música escolhida com esse nome.
+
+PERSONALIZAR
+1. Abra index.html em um editor de texto.
+2. Procure pela carta e troque o texto pelo que você quiser dizer.
+3. Procure por "Se eu pudesse voltar no tempo" para editar a surpresa final.
+4. A data já está configurada para 20/03/2026.
+
+TESTAR NO TERMUX
+1. Extraia o ZIP.
+2. Entre na pasta do projeto.
+3. Execute: python -m http.server 8080
+4. Abra no navegador: http://localhost:8080
+
+PUBLICAR
+Este é um site estático. Você pode enviar a pasta do projeto para um serviço de hospedagem estática, como Cloudflare Pages ou Netlify. Faça o upload da pasta do projeto (ou conecte um repositório Git) e a plataforma fornecerá o link público.
+Importante: antes de publicar, coloque as fotos e a música que deseja compartilhar. Não coloque fotos privadas ou conteúdo que ela não gostaria de ver compartilhado publicamente.
